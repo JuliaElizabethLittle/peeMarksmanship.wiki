@@ -23,3 +23,7 @@ In this particular case we are asking the Arduino to check three sensors at the 
 
 **What does it mean?**
 
+This diagram starts with score = 0. 
+The first thing it does is check (analogRead) sensor A. If this sensor has a value above 0 you add the value times 20 to the score. Once that is done or if A equals 0 you proceed to the next sensor, B. You also check (analogRead) that one and repeat the same procedure as in the sensor A, except this time you multiply the result just by 10. 
+As would be expected, you also follow the same steps for sensor C (this time multiplying the result of the sensor by 5).
+Once the three sensors have been checked (note that is this diagram checks one sensor at a time, as oposed to our initial one) it checks to see if the chain has been pulled (or the toilet has been flushed, for the non-british). It does this by digitallyReading a button. If it hasn't been pushed (therefore is LOW) It proceeds to checking the sensors again and restarts the loop. It it has been pushed (therefore is HIGH) it prints the value of SCORE (which will have added the result of each sensor every time one gave a value above 0) on a LCD screen, waits for a second and restarts the cycle from the beginning - setting the Score to 0. 
