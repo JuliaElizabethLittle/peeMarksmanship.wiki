@@ -7,4 +7,4 @@ Welcome to the peeMarksmanship wiki!
 
 * [FlowChart](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/FlowChart)
 
-* [Proces]
+* [Proces](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Proces)
