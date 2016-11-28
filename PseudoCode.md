@@ -71,6 +71,7 @@ So when do the problems come? Well, when we decide that we only want the value o
 
 ![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/Screen%20Shot%202016-11-28%20at%2016.38.10.png)
 
+The idea was that the variable chain went in function of the button ( = 2 ) when LOW (it usually is set al high) printed the score, and reset the marker to 0. 
 And we wrote it the following way:
 
 ```c++
@@ -83,4 +84,4 @@ if(chain == LOW){
 }
 ```
 
-Sadly it doesn't work... Is the button not connected properly? Is the code poorly written? We'll keep you posted!
+Sadly it doesn't work... We tried changing `HIGH` for `LOW` but with one the score is always printing, and with the other one it never is. Is the button not connected properly? Is the code poorly written? We'll keep you posted!
