@@ -6,7 +6,11 @@ First of all we had to think of what to do. We wanted our project to be fun, sin
 
 * [Brainstorming](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Brainstorming)
 
+Here is the project we finally chose:
+
 * [Project Description](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Description)
+
+How our product was going to work:
 
 * [FlowChart](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/FlowChart)
 
