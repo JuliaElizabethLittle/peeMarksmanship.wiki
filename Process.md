@@ -1,4 +1,4 @@
-Our initial shot at creating a FlowDiagram to show the steps the Arduino would have to follow was the onw you can see below:
+Our initial shot at creating a FlowDiagram to show the steps the Arduino would have to follow was the one you can see below:
 
 #**Old Flowchart:**
 
