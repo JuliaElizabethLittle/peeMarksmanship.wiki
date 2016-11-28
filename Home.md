@@ -1,7 +1,7 @@
 Welcome to the peeMarksmanship wiki!
 
 
-
+* [Brainstorming](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Brainstorming)
 
 * [Project Description](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Description)
 
