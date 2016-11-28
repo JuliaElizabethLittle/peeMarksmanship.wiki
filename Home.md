@@ -2,6 +2,7 @@ Welcome to the peeMarksmanship wiki!
 
 We're Julia, Mariona and Dani and this is the wiki for our project at Elisava. The subject is all about Arduino, so our assignment was basically to do something fun with Arduino. So, here it is:
 
+First of all we had to think of what to do. We wanted our project to be fun, since we'd be working on it for so many weeks... So we had a little Brainstorming session and here was the outcome:
 
 * [Brainstorming](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Brainstorming)
 
