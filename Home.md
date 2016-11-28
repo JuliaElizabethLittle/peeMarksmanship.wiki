@@ -17,3 +17,4 @@ How our product was going to work:
 * [Proces](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Proces)
 
 Here we have specified all the bits and pieces we'll be needing:
+* [Bits and Piedes](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Bits-and-Pieces)
