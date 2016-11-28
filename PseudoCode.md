@@ -69,4 +69,16 @@ So at the end, the final value of `score` is the added value of all the sensors 
 
 So when do the problems come? Well, when we decide that we only want the value of `score` when we press a pushbutton (that would be our chain). 
 
-![bread](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/3221961-eagle-breadboard-export-20161128-24114-12l7d3l.brd)
+![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/Screen%20Shot%202016-11-28%20at%2016.38.10.png)
+
+And we wrote it the following way:
+
+```c++
+chain = digitalRead(button);
+//Serial.println(chain);
+
+if(chain == LOW){
+    Serial.println(score);
+    score = 0;
+}
+```
