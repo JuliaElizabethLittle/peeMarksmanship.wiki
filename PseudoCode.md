@@ -1,3 +1,6 @@
+###SCORE
+
+
 So to start off we started with the calculation. As we said, the rain sensors weren't working correctly so we were using a POT sensor. 
 So basically we want to read the value the sensor is giving you (a value between 0 and 1023) and map it so the value is between 0 and 10. Then if this value is above 0 we want to add it to the score. Because it is read by sensor A we want it to be times 20. To make sure it was all happening correctly we printed everything out on our Serial print. If the value vas zero we also wanted to know, so it would print that the sensor wasn't receiving any values. We can see below how we did it:
 
@@ -58,3 +61,6 @@ delay(5);
 ```
 
 So at the end, the final value of `score` is the added value of all the sensors (multiplied by their scoring).
+
+
+###CHAIN
