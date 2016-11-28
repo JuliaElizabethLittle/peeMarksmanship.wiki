@@ -11,7 +11,8 @@ The thing is, we bought the sensors, and received them (on time) but they weren'
 We bought three sensors (one for each level of accuracy) and only one would read the liquid on them, and all three after 5 minutes of them being around water started to oxidate. So that was a bit of a disappointment...
 We are going to try soldering over the circuit of them to see if they then work better. So far we've been testing with Pot sensors to see if our code was working properly. Here we can see a diagram of how it should be connected:
 
-![]https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/Screen%20Shot%202016-11-28%20at%2021.37.16.png
+![]
+https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/Screen%20Shot%202016-11-28%20at%2021.37.16.png
 
 ### Arduino
 
