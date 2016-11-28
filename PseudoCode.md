@@ -82,3 +82,5 @@ if(chain == LOW){
     score = 0;
 }
 ```
+
+Sadly it doesn't work... Is the button not connected properly? Is the code poorly written? We'll keep you posted!
