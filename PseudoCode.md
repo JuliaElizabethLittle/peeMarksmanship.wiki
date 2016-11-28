@@ -64,3 +64,5 @@ So at the end, the final value of `score` is the added value of all the sensors 
 
 
 ###CHAIN
+
+So when do the problems come? Well, when we decide that we only want the value of `score` when we press a pushbutton (that would be our chain). 
