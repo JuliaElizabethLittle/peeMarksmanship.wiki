@@ -20,3 +20,7 @@ How our product was going to work:
 
 Here we have specified all the bits and pieces we'll be needing:
 * [Bits and Pieces](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Bits-and-Pieces)
+
+Once we had everything ready we took our first shot at writting code:
+
+* PseudoCode
