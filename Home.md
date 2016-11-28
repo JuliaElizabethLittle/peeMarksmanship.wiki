@@ -14,7 +14,7 @@ How our product was going to work:
 
 * [FlowChart](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/FlowChart)
 
-* [Proces](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Proces)
+* [Process](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Proces)
 
 Here we have specified all the bits and pieces we'll be needing:
-* [Bits and Piedes](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Bits-and-Pieces)
+* [Bits and Picdes](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Bits-and-Pieces)
