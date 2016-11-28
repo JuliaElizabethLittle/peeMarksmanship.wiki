@@ -20,6 +20,6 @@ We bought an [Arduino Uno](https://store.arduino.cc/product/GBX00066) board, wit
 Here is where we had to improvise... Because we were making a bullseye that had to go in a toilet, we needed it to be waterproof, so being the designers that we are, we decided to model a 3D bullseye of our own design and 3D print it. 
 
 ![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/15139451_10210235413195809_1771455141_n.png.jpeg)
-![](peeMarksmanship/img/15139623_10210235413155808_344175136_n.png.jpeg)
-![](peeMarksmanship/img/15174637_10210235413235810_299962559_n.png.jpeg)
-![](peeMarksmanship/img/15211786_10210235413115807_712876563_n.png.jpeg)
+![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/15139623_10210235413155808_344175136_n.png.jpeg)
+![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/15174637_10210235413235810_299962559_n.png.jpeg)
+![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/15211786_10210235413115807_712876563_n.png.jpeg)
