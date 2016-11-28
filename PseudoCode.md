@@ -56,3 +56,5 @@ if (sensorC > 0){
 
 delay(5);
 ```
+
+So at the end, the final value of `score` is the added value of all the sensors (multiplied by their scoring).
