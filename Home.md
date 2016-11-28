@@ -15,3 +15,5 @@ How our product was going to work:
 * [FlowChart](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/FlowChart)
 
 * [Proces](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Proces)
+
+Here we have specified all the bits and pieces we'll be needing:
