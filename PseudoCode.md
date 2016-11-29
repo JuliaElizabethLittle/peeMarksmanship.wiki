@@ -27,7 +27,7 @@ delay(5);
 
 Since it worked we did the Same for sensorB and SensorC. With the difference, that each time a new sensor was read the value was **added** to the variable score:
 
-```c++
+```arduino
 
 sensorB = analogRead (A1);
 sensorB = map(sensorB,0,1023,0,10);
@@ -74,7 +74,7 @@ So when do the problems come? Well, when we decide that we only want the value o
 The idea was that the variable chain went in function of the button ( = 2 ) when LOW (it usually is set al high) printed the score, and reset the marker to 0. 
 And we wrote it the following way:
 
-```c++
+```arduino
 chain = digitalRead(button);
 //Serial.println(chain);
 
