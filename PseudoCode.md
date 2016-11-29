@@ -6,7 +6,7 @@ So basically we want to read the value the sensor is giving you (a value between
 
 ![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/Screen%20Shot%202016-11-28%20at%2016.35.29.png)
 
-```c++
+```arduino
 sensorA = analogRead (A0);
 sensorA = map(sensorA,0,1023,0,10);
 
