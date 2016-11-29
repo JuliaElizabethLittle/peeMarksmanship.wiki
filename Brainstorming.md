@@ -1,6 +1,6 @@
 # BRAINSTORMING
 
-To decide what idea to choose we had a little brainstorming sesh. For some inspiration we had the [Makezine](http://makezine.com/projects/)website open, and had a browse for fun projects that could inspire us. 
+To decide what idea to choose we had a little brainstorming sesh. For some inspiration we had the [Makezine](http://makezine.com/projects/) website open, and had a browse for fun projects that could inspire us. 
 We came up with these ideas:
 
 * When you're stressed out it sends you cute pictures of cats.
