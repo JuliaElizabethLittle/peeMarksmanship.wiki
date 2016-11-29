@@ -5,7 +5,7 @@ We're Julia, Mariona and Dani and this is the wiki for our project at Elisava. T
 First of all we had to think of what to do. We wanted our project to be fun, since we'd be working on it for so many weeks... So we had a little Brainstorming session and here was the outcome:
 
 * [Brainstorming](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Brainstorming)
-* [References}(https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/References)
+* [References](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/References)
 
 Here is the project we finally chose:
 
