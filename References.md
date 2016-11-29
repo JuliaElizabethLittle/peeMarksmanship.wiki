@@ -1,4 +1,4 @@
-As we said in the Brainstorming part we had open in the background the [Makezine page](www.makezine.com). And here we're going to reference some of the projects that inspired us. 
+As we said in the Brainstorming part we had open in the background the [Makezine page](http://makezine.com). And here we're going to reference some of the projects that inspired us. 
 The first one we saw is directly related to the idea we chose:
 
 * ["Didn't wash his hands" alarm](http://makezine.com/projects/didnt-wash-hands-alarm/)
@@ -31,4 +31,3 @@ This one follows the Same principle of tweeting what you type...
 From here we based our idea to have a LCD display in which the results would scroll by, so everyone in the bar could see how neat you'd just been in the WC.
 
 > The idea was to use an Arduino Uno and a GSM shield that allows me to send a text message to the Arduino/GSM. Once in the Arduino, the text message is extracted, manipulated a bit, and then displayed scrolling across a 16×2 LCD affixed to my office door. To mount the display on the door, a bracket was made with a 3D printer, and a cable connects the Arduino to the LCD.
-
