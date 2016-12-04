@@ -1,3 +1,3 @@
 Since we're studying design we couldn't resist the temptation to do some sketching, and drawing... 
 
-![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/sketches_pee.pdf)
+![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/Screen%20Shot%202016-12-04%20at%2013.21.38.png)
