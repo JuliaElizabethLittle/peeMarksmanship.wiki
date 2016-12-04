@@ -1,3 +1,3 @@
 Since we're studying design we couldn't resist the temptation to do some sketching, and drawing... 
 
->**SOON TO COME**
+![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/sketches_pee.pdf)
