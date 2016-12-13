@@ -54,3 +54,66 @@ void sendTweet(String tweetText){
 }
 
 ```
+
+Once That was out of the way, our code looked much neater!
+
+```arduino
+void setup() {
+ 
+  lcd.begin(16, 2);
+  pinMode(button, INPUT_PULLUP);
+  Serial.begin(9600);
+  delay(4000);
+  //while(!Serial);
+  Bridge.begin();
+  
+}
+
+void loop() {
+ 
+    
+    sensors[0] = map(analogRead(A0), 0, 1023, 0, 10);
+    score =  sensors[0] * 20;
+
+    sensors[1] = map(analogRead (A1), 0, 1023, 0, 10);
+    score = score + sensors[1] * 10;
+
+    sensors[2] = map(analogRead (A2), 0, 1023, 0, 10);
+    score = score + sensors[2] * 5;
+
+
+    chain = digitalRead(button);
+
+    if (chain == LOW) {
+      counter = 0;
+      lcd.clear();
+      lcd.print(score);
+      
+      if(highscore<score){
+        
+        highscore = score;
+        Serial.println("Running SendATweet");
+  
+         // define the text of the tweet we want to send
+        String tweetText("There's a new highscore: " + String(highscore));
+        sendTweet(tweetText);    
+      }
+      delay(1000);
+  
+    }
+    //Every five seconds it changes the screen from current score to highscore 
+    if (score==lastscore){
+      counter+=1;
+      
+      if (counter>=50) {
+        lcd.clear();
+        lcd.print("highscore: ");
+        lcd.print(highscore);
+      }
+      
+    }
+    lastscore=score;
+    delay(100);
+  }  
+
+```
