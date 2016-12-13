@@ -84,4 +84,5 @@ if(chain == LOW){
 }
 ```
 
-Sadly it doesn't work... We tried changing `HIGH` for `LOW` but with one the score is always printing, and with the other one it never is. Is the button not connected properly? Is the code poorly written? We'll keep you posted!
+
+Adding [High Score](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/High-Score) was the next step!
