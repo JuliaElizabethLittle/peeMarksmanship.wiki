@@ -77,7 +77,6 @@ void setup() {
 }
 
 void loop() {
-  while (true) {
     
     sensors[0] = map(analogRead(A0), 0, 1023, 0, 10);
     score =  sensors[0] * 20;
@@ -93,30 +92,23 @@ void loop() {
 
     if (chain == LOW) {
       counter = 0;
-      if(highscore<score) highscore = score;
-        
-      lcd.clear();
-      
+
+      if(highscore<score) highscore = score; 
+      lcd.clear(); 
       lcd.print(score);
-      delay(1000);
-  
+      delay(1000)
     }
 
     if (score==lastscore){
-
       counter+=1;
+
       if (counter>=50) {
         lcd.clear();
         lcd.print("highscore: ");
         lcd.print(highscore);
-      }
-        
-      
-      
+      }  
     }
     lastscore=score;
     delay(100);
-
-  }
 }
 ```
