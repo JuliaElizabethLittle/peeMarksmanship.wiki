@@ -53,7 +53,7 @@ The thing is, if the sensor has a value of 0, since there is a multiplication la
 
 Since `sensorA` would be in the first position of the array (position 0) we say: `sensor[0]` and we directly map our it's value introducing the first variable to be `A0` and then directly set the `score` to be the value of the sensor times 20.
 
-Once we cleared up all the code, and also introduced the high score system the whole thing looked like this:
+Once we cleared up all the code, and also introduced the [high score](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/High-Score) system the whole thing looked like this:
 
 ```arduino
 // include the library code:
