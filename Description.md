@@ -8,4 +8,4 @@ The bullseye has three different levels, each one related to a different score (
 
 There is a button connected to the chain (button you push to flush the toilet) that when you push it prints out your final score on the display and resets the score. 
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://vimeo.com/195442188)
+[![VIDEO](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/Screen%20Shot%202016-12-13%20at%2012.40.52.png)](https://vimeo.com/195442188)
