@@ -113,4 +113,4 @@ void loop() {
 }
 ```
 
-And we finally [put it all together.](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/All-together-now)
+Then we tried out [the twitter thing.](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Posting-to-Twitter)
