@@ -15,7 +15,7 @@ How our product was going to work:
 
 * [FlowChart](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/FlowChart)
 
-* [Process](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Proces)
+  * [Process](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Proces) (of the flowchart)
 
 * [Sketches](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Sketches) (Because after all, we're in ELISAVA)
 
