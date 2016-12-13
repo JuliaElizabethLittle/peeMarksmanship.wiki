@@ -27,3 +27,5 @@ Once we had everything ready we took our first shot at writing code:
 * [Score](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Score)
 
 And once that was working we decided to take things to the next step and add some cool new stuff.
+
+* [Extra Features ](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Extra-Features) (a.k.a. cool new stuff)
