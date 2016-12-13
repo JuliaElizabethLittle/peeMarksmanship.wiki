@@ -23,23 +23,9 @@ void loop() {}
 So the first thing it does is set up the library included in Arduino, and then it declares all the pins that are connected to the display. 
 After that you simply ask the lcd to begin (by introducing the number of columns and rows (16,1) and then it's as easy as printing the text you want there to appear. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
  
 * [Liquid Crystal Library](https://www.arduino.cc/en/Reference/LiquidCrystal)
 * [Display() NoDisplay()](https://www.arduino.cc/en/Reference/LiquidCrystal)
+
+
+Then we [joined the three of them](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Score-,-Highscore-&--LCD)
