@@ -9,7 +9,7 @@ First of all we had to think of what to do. We wanted our project to be fun, sin
 
 Here is the project we finally chose:
 
-* [Project Description](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Description)
+* [Project Description](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Description) (with a cool video)
 
 How our product was going to work:
 
