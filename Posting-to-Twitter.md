@@ -130,4 +130,6 @@ void loop()
 
 ```
 
-And it worked without problem! So now the next step was to combine both codes. But that will be further explained in the CODE page.
+And it worked without problem! 
+
+So we finally [put it all together.](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/All-together-now)
