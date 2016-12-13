@@ -25,3 +25,5 @@ Here we have specified all the bits and pieces we'll be needing:
 Once we had everything ready we took our first shot at writing code:
 
 * [Score](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Score)
+
+And once that was working we decided to take things to the next step and add some cool new stuff.
