@@ -1,6 +1,6 @@
 So here is where all the fun happens!!
 
-So once we had all the code for the score set up, and the pot sensors (since our liquid sensors never actually worked) detected and calculated the value, and we had a high score system up and running, we thought it would be fun if every time there was a new high score this was updated in the twitter page. So we started looking at different ways this could be done, examples in other projects and so on, and we found the following ones:
+Once we had all the code for the score set up, and the pot sensors (since our liquid sensors never actually worked) detected and calculated the value, and we had a high score system up and running, we thought it would be fun if every time there was a new high score this was updated in the twitter page. So we started looking at different ways this could be done, examples in other projects and so on, and we found the following ones:
 
 * [Arduino Twitter Tutorial](https://www.arduino.cc/en/Tutorial/TwitterClientWPA)
 * [1sheeld](http://1sheeld.com/how-to-post-on-twitter-from-your-arduino-comparison-between-using-ethernet-shield-spark-core-and-1sheeld/)
