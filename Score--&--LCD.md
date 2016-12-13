@@ -35,10 +35,14 @@ And now here come the changes! First of all we used to have:
 
 ```arduino
 
+sensorA = analogRead (A0);
+sensorA = map(sensorA,0,1023,0,10);
+
 if (sensorA > 0){
   score = sensorA*20;
+}
 ```
-The thing is, if the sensor has a value of 0, since there is a multiplication later on, the value would still be 0. so it's basically redundant. It can be much more efficiently written like this:
+The thing is, if the sensor has a value of 0, since there is a multiplication later on, the value would still be 0. so it's basically redundant. Also say that `sensorA` is the value detected by A0, and we later map it out, when it can be much more efficiently written like this:
 
 ```arduino
 
@@ -47,4 +51,4 @@ The thing is, if the sensor has a value of 0, since there is a multiplication la
 
 ```
 
-Since `sensorA` would be in the first position of the array (position 0) we say: `sensor[0]` and we directly map our it's value. 
+Since `sensorA` would be in the first position of the array (position 0) we say: `sensor[0]` and we directly map our it's value introducing the first variable to be `A0` and then directly set the `score` to be the value of the sensor times 20.
