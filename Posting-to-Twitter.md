@@ -26,7 +26,7 @@ The setup page hasn't been included since then anyone would be able to use it an
 Once we had our Yún up and running (we checked by running the score code on it and seeing how that worked out) we created a twitter account for our product: [PeeMarksmanship](https://twitter.com/MarksmanshipPee)
 In which the high scores would be updated every time there was a new one. In order to do this we had to register as a [Twitter developer](https://dev.twitter.com/resources/signup).
 
-Once Everything was in place, the arduino connected to the wifi and the twitter account all set up, we decided to test some code:
+Once Everything was in place, the arduino connected to the wifi and the twitter account all set up, we decided to test some code (extracted from the [Teembo example](https://temboo.com/arduino/yun/tweet)):
 
 ```arduino
 /*
