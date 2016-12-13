@@ -17,6 +17,8 @@ We are going to try soldering over the circuit of them to see if they then work 
 
 We bought an [Arduino Uno](https://store.arduino.cc/product/GBX00066) board, with some [wires](https://store.arduino.cc/product/C000036) and a [bread board and more cables.](https://store.arduino.cc/product/M000005). We also needed some [pushbuttons](https://store.arduino.cc/product/C000027) and a [LCD display](https://store.arduino.cc/product/C000046). All the other things we already had (resistors, LED's etc). But can also be found at the [Arduino Store](https://store.arduino.cc)
 
+Further developements made us switch to the much cooler and more importantly internet connected [Arduino Yún](https://store.arduino.cc/product/A000008)
+
 ## Not-so-electrical bits
 
 Here is where we had to improvise... Because we were making a bullseye that had to go in a toilet, we needed it to be waterproof, so being the designers that we are, we decided to model a 3D bullseye of our own design and 3D print it. 
@@ -25,3 +27,5 @@ Here is where we had to improvise... Because we were making a bullseye that had 
 ![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/15139623_10210235413155808_344175136_n.png.jpeg)
 ![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/15174637_10210235413235810_299962559_n.png.jpeg)
 ![](https://github.com/JuliaElizabethLittle/peeMarksmanship/blob/master/img/15211786_10210235413115807_712876563_n.png.jpeg)
+
+
