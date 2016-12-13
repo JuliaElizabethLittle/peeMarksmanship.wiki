@@ -22,7 +22,7 @@ int chain;
 ```
 We don't change anything from the setup, we simply combine both the existing ones:
 
-```
+```arduino
 
 void setup() {
   pinMode(button, INPUT_PULLUP);
