@@ -33,3 +33,9 @@ And once that was working we decided to take things to the next step and add som
   * [High Score](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/High-Score)
   * [LCD Display](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/LCD-Display)
   * [Twitter](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Posting-to-Twitter)
+
+Once everything was tested out individually we had to join it all
+
+* [All together now](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/All-together-now) 
+(after testing it first bit by bit with just the score, the high score and the LCD)
+  * [Score, Highscore & LCD](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Score-,-Highscore-&--LCD)
