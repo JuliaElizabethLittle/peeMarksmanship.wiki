@@ -112,3 +112,5 @@ void loop() {
     delay(100);
 }
 ```
+
+And we finally [put it all together.](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/All-together-now)
