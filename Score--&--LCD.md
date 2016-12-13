@@ -31,31 +31,20 @@ void setup() {
   lcd.begin(16, 2);
 }
 ```
-And now here come the changes! First of all we used to have 
+And now here come the changes! First of all we used to have:
 
 ```arduino
 
-void loop() {
-  
-    
+if (sensorA > 0){
+  score = sensorA*20;
+```
+The thing is, if the sensor has a value of 0, since there is a multiplication later on, the value would still be 0. so it's basically redundant. It can be much more efficiently written like this:
+
+```arduino
+
     sensors[0] = map(analogRead(A0), 0, 1023, 0, 10);
     score =  sensors[0] * 20;
 
-    sensors[1] = map(analogRead (A1), 0, 1023, 0, 10);
-    score = score + sensors[1] * 10;
-
-    sensors[2] = map(analogRead (A2), 0, 1023, 0, 10);
-    score = score + sensors[2] * 5;
-
-
-    chain = digitalRead(button);
-
-    if (chain == LOW) { 
-      lcd.print(score);
-      delay(1000);
-  
-    }
-    delay(100);
-}
-
 ```
+
+Since `sensorA` would be in the first position of the array (position 0) we say: `sensor[0]` and we directly map our it's value. 
