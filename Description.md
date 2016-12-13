@@ -7,3 +7,5 @@ Bullseye for toilets that measures one's aim while peeing. It's intended for pub
 The bullseye has three different levels, each one related to a different score (5,10,20). The circles are not concentric. At the bottom of each level there is a sensor that measures the volume of liquid/time. The score is based of the amount of liquid that pases though each sensor. 
 
 There is a button connected to the chain (button you push to flush the toilet) that when you push it prints out your final score on the display and resets the score. 
+
+![Video](https://vimeo.com/195442188)
