@@ -1,4 +1,4 @@
-We now had a bit of code that calculated the [score](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Score)score of our sensors, and a bit of code that could print [Hello World! to our LCD display](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/LCD-Display) (very useful!)
+We now had a bit of code that calculated the [score](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/Score)of our sensors, and a bit of code that could print [Hello World! to our LCD display](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/LCD-Display) (very useful!)
 
 So we wanted to join them. But first we cleared up a bit the score code. We included Arrays and got rid of everything that wasn't useful. The first bit had to of course include the LiquidCrystal library and the array for the screen
 
