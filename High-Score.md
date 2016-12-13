@@ -26,3 +26,5 @@ if (chain == LOW) {
 
 The second if only happens if the chain is being pulled and it says that is the value of high score is smaller that 0 it must update it's value to be equal to the score. 
 The first time this happens of course it will be updated, for any value will be higher than 0. After that Arduino will remember this value, and until a newer, higher score is processed it won't be updated. Saving this way the highest value all the time. 
+
+The next step was trying out the [LCD](https://github.com/JuliaElizabethLittle/peeMarksmanship/wiki/LCD-Display)
