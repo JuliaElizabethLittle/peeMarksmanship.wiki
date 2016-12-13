@@ -117,3 +117,6 @@ void loop() {
   }  
 
 ```
+
+As we can see where you define the text of the tweet you want to send we call the function `String tweetText` and it will directly run the whole thing from the top. 
+
